@@ -7,6 +7,7 @@
 - GSAP 捲動動畫、平滑捲動；沒有放照片也有設計過的版面
 - 推上 GitHub 自動部署到 GitHub Pages；也能放 Vercel、Cloudflare
 - 聯絡表單可以接 Cloudflare Worker：留言存進 D1 資料庫，有網域還能寄信通知你（見 [`contact-worker/`](contact-worker/README.md)）
+- 放 Vercel 的話可以加後端：聯絡頁留言板、作品頁按讚，資料存 Upstash Redis（見 [`api/`](api/README.md)）
 
 範例人物「盧小熙」是老師拿自己的資料和專案做的，全部換成你的。
 

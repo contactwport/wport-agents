@@ -1,4 +1,5 @@
 ---
+import LikeButton from '../../../shared/LikeButton.astro';
 import Layout from '../Layout.astro';
 import Cover from '../components/Cover.astro';
 import { render, type CollectionEntry } from 'astro:content';
@@ -85,4 +86,5 @@ const split = (r: string) => {
       </a>
     </section>
   )}
+  <LikeButton id={entry.id} />
 </Layout>

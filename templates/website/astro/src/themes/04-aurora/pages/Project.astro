@@ -1,4 +1,5 @@
 ---
+import LikeButton from '../../../shared/LikeButton.astro';
 import Layout from '../Layout.astro';
 import Device from '../components/Device.astro';
 import W from '../components/W.astro';
@@ -76,4 +77,5 @@ const num = (s: string) => { const all = s.match(/\d[\d,.]*(?:\s*[–~-]\s*\d[\d
       </nav>
     )}
   </article>
+  <LikeButton id={entry.id} />
 </Layout>

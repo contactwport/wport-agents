@@ -1,4 +1,5 @@
 ---
+import LikeButton from '../../../shared/LikeButton.astro';
 import Layout from '../Layout.astro';
 import Arrow from '../components/Arrow.astro';
 import Media from '../components/Media.astro';
@@ -78,4 +79,5 @@ const nextIdx = next ? (index + 1) % total : 0;
       </a>
     )}
   </article>
+  <LikeButton id={entry.id} />
 </Layout>

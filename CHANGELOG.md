@@ -1,5 +1,11 @@
 # 更新紀錄
 
+## 2026-12-01　後端入門：留言板＋按讚（Vercel）
+
+- `templates/website/astro/api/`：Vercel Functions，`guestbook.js`（留言板）、`likes.js`（按讚），資料存 Upstash Redis，不用裝套件。教學步驟在 `api/README.md`。
+- `src/shared/Guestbook.astro`（聯絡表單下面）、`LikeButton.astro`（作品頁右下角浮動）；10 種風格都接好了。
+- `site.config.mjs` 新增 `backend`：填 `'vercel'` 才出現，預設關閉，GitHub Pages 的網站不受影響。
+
 ## 2026-11-25　一頁式範例重做、themes 不會再截到別的資料夾
 
 - `templates/website/astro/code_artifact.html`：一頁式範例重做（總覽第一張 00-one-page）。內容跟 10 種風格同一份（盧小熙），有大頭照、數字、作品封面、經歷時間軸、GSAP 進場動畫；單一檔案，直接打開就能看，沒照片也不會破版。

@@ -1,4 +1,5 @@
 ---
+import LikeButton from '../../../shared/LikeButton.astro';
 import { kp } from '../components/kp';
 import Layout from '../Layout.astro';
 import Plate from '../components/Plate.astro';
@@ -89,4 +90,5 @@ const pull = d.results[0];
       </a>
     )}
   </article>
+  <LikeButton id={entry.id} />
 </Layout>

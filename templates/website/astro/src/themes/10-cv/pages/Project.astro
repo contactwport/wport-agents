@@ -1,4 +1,5 @@
 ---
+import LikeButton from '../../../shared/LikeButton.astro';
 import Layout from '../Layout.astro';
 import Crumbs from '../components/Crumbs.astro';
 import Sec from '../components/Sec.astro';
@@ -58,4 +59,5 @@ const coverTall = isTall(d.cover);
     {prev ? <a href={u(`/projects/${prev.id}/`)} data-key="prev"><span class="mono"><kbd class="kbd">←</kbd> 上一個</span><b>{prev.data.title}</b></a> : <span></span>}
     {next && next.id !== entry.id ? <a class="nx" href={u(`/projects/${next.id}/`)} data-key="next"><span class="mono">下一個 <kbd class="kbd">→</kbd></span><b>{next.data.title}</b></a> : <span></span>}
   </nav>
+  <LikeButton id={entry.id} />
 </Layout>
