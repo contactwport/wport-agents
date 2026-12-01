@@ -1,4 +1,5 @@
 ---
+import LikeButton from '../../../shared/LikeButton.astro';
 import Layout from '../Layout.astro';
 import Px from '../components/Px.astro';
 import { render, type CollectionEntry } from 'astro:content';
@@ -93,4 +94,5 @@ const host = (url: string) => url.replace(/^https?:\/\/(www\.)?/, '').replace(/\
       </a>
     </section>
   )}
+  <LikeButton id={entry.id} />
 </Layout>

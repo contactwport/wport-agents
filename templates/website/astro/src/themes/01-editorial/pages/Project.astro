@@ -1,4 +1,5 @@
 ---
+import LikeButton from '../../../shared/LikeButton.astro';
 import { kp } from '../components/kp';
 import Layout from '../Layout.astro';
 import Media from '../components/Media.astro';
@@ -87,4 +88,5 @@ const gal = d.gallery.map((g) => ({ ...g, r: ratio(g.src, 16 / 10) }));
       </a>
     )}
   </article>
+  <LikeButton id={entry.id} />
 </Layout>

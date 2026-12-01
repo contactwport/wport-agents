@@ -2,6 +2,7 @@
 // 聯絡表單（共用）：site.config.mjs 的 contactEndpoint 有填就送到 Worker（存進 D1），沒填就顯示寄信按鈕。
 // 結構和送出邏輯共用；樣式由風格決定，class：.form .field .btn .form-msg .form-off；送出狀態看 form[data-state]
 import { config } from '../lib/site';
+import Guestbook from './Guestbook.astro';
 interface Props { email?: string }
 const { email } = Astro.props;
 const endpoint = config.contactEndpoint;
@@ -22,6 +23,7 @@ const endpoint = config.contactEndpoint;
     {email && <a class="btn" href={`mailto:${email}`}>寄信給我</a>}
   </div>
 )}
+<Guestbook />
 <script>
   const form = document.querySelector<HTMLFormElement>('form[data-contact]');
   if (form) {
